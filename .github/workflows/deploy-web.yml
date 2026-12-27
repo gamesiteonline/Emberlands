@@ -1,0 +1,36 @@
+name: Deploy Emberlands Web
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: emberlands-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download verified early-access web release
+        run: |
+          curl --fail --location --retry 2 --max-time 600 --output web.zip https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Web.zip
+          echo "ee2194856db1746787d5b7036d2d03d41d4ccbf97c3c6089a8b7dc27e41fc8ea  web.zip" | sha256sum -c -
+          mkdir -p site
+          unzip -q web.zip -d site
+          test -f site/index.html
+          test -f site/index.pck
+          test -f site/index.wasm
+          touch site/.nojekyll
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload static web game
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
