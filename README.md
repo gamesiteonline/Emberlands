@@ -9,6 +9,7 @@
 
 A single-player, open-world survival adventure by **Fahad Mohammed** · **GameSite Online**
 
+[![Website](https://img.shields.io/badge/WEBSITE-DOWNLOAD_HUB-154a43?style=for-the-badge)](https://gamesiteonline.github.io/Emberlands/)
 [![Releases](https://img.shields.io/badge/EXPLORE-RELEASES-f0b45c?style=for-the-badge&logo=github)](https://github.com/gamesiteonline/Emberlands/releases)
 [![Godot](https://img.shields.io/badge/ENGINE-GODOT_4.8-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
 [![Feedback](https://img.shields.io/badge/FEEDBACK-ISSUES-154a43?style=for-the-badge&logo=github)](https://github.com/gamesiteonline/Emberlands/issues)
@@ -30,7 +31,7 @@ The world spans approximately **4.096 × 4.096 km**, with forests, mountains, ma
 
 ## Download & installation
 
-Visit the [official releases page](../../releases) for the available platform builds, version notes, checksums and limitations. [SHA-256 checksums](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/SHA256SUMS.txt) · [All credits](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Credits.zip).
+Open the [official Emberlands download website](https://gamesiteonline.github.io/Emberlands/) or visit the [official releases page](../../releases) for the available platform builds, version notes, checksums and limitations. [SHA-256 checksums](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/SHA256SUMS.txt) · [All credits](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Credits.zip).
 
 | Platform | Official download | Instructions |
 | --- | --- | --- |
