@@ -15,7 +15,7 @@ A single-player, open-world survival adventure by **Fahad Mohammed** · **GameSi
 
 </div>
 
-> **Early access:** This is an independently developed survival adventure. The first public platform builds are being prepared and tested. Download only files actually listed in [Releases](../../releases). Device performance and platform compatibility can vary.
+> **Early access:** This is an independently developed survival adventure. Version 0.7 is now published for Android, Windows, Linux, Web and experimental macOS. Download the verified packages from [Releases](../../releases). Device performance and platform compatibility can vary.
 
 ## A world waiting to be discovered
 
@@ -30,15 +30,16 @@ The world spans approximately **4.096 × 4.096 km**, with forests, mountains, ma
 
 ## Download & installation
 
-Visit the [official releases page](../../releases) for the available platform builds, version notes, checksums and limitations.
+Visit the [official releases page](../../releases) for the available platform builds, version notes, checksums and limitations. [SHA-256 checksums](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/SHA256SUMS.txt) · [All credits](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Credits.zip).
 
-| Platform | Instructions |
-| --- | --- |
-| **Android** | Download the signed APK when listed. Install on a compatible Android 7+ ARM64 device; approve installation from the browser or file manager only if you trust the download. An update must retain the original package/signing identity. Back up important saves before updating. |
-| **Windows** | Download and extract the Windows ZIP, then start `Emberlands.exe` from the extracted folder. Keep companion game files together. |
-| **Linux** | Download and extract the Linux ZIP; launch the provided executable. If needed, make it executable with `chmod +x Emberlands.x86_64`. |
-| **Web** | Download the web ZIP when available, extract and serve the folder over HTTP(S) using a compatible WebGL 2 browser. Opening `index.html` directly from disk is not recommended. |
-| **macOS / iOS** | Distribution depends on build availability, signing and platform testing. No App Store availability is claimed. |
+| Platform | Official download | Instructions |
+| --- | --- | --- |
+| **Android** | [Download](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Android-arm64.apk) | Download the signed APK. Install on a compatible Android 7+ ARM64 device; approve installation from the browser or file manager only if you trust the download. An update must retain the original package/signing identity. Back up important saves before updating. |
+| **Windows** | [Download](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Windows-x86_64.zip) | Download and extract the Windows ZIP, then start `Emberlands.exe` from the extracted folder. Keep companion game files together. |
+| **Linux** | [Download](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Linux-x86_64.zip) | Download and extract the Linux ZIP; launch the provided executable. If needed, make it executable with `chmod +x Emberlands.x86_64`. |
+| **Web** | [Download](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Web.zip) | Download the web ZIP, extract and serve the folder over HTTP(S) using a compatible WebGL 2 browser. Opening `index.html` directly from disk is not recommended. |
+| **macOS (experimental)** | [Download](https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-macOS-Universal-UNSIGNED.zip) | Universal Intel/Apple Silicon build, macOS 11+, unsigned and not notarized. Native Mac testing remains pending. |
+| **iOS** | Not available | No iPhone/iPad build or App Store availability. |
 
 ## How to play
 
