@@ -15,15 +15,17 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
       - name: Download verified early-access web release
         run: |
           curl --fail --location --retry 2 --max-time 600 --output web.zip https://github.com/gamesiteonline/Emberlands/releases/download/v0.7.0/Emberlands-v0.7-Web.zip
           echo "ee2194856db1746787d5b7036d2d03d41d4ccbf97c3c6089a8b7dc27e41fc8ea  web.zip" | sha256sum -c -
-          mkdir -p site
-          unzip -q web.zip -d site
-          test -f site/index.html
-          test -f site/index.pck
-          test -f site/index.wasm
+          mkdir -p site/play
+          unzip -q web.zip -d site/play
+          test -f site/play/index.html
+          test -f site/play/index.pck
+          test -f site/play/index.wasm
+          cp index.html emberlands-icon.png site/
           touch site/.nojekyll
       - name: Configure Pages
         uses: actions/configure-pages@v5
